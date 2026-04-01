@@ -4,7 +4,7 @@ Cena 3D interativa exibindo um cubo com câmera em perspectiva, desenvolvida com
 
 ## Descrição
 
-A aplicação renderiza um cubo 3D iluminado em uma cena escura. O usuário pode manipular a câmera com o mouse para observar o cubo sob qualquer ângulo. A cena se adapta automaticamente ao redimensionamento da janela.
+A aplicação renderiza um cubo 3D iluminado em uma cena escura. O cubo gira continuamente para dar um visual mais dinâmico e atraente. O usuário também pode manipular a câmera com o mouse para observar o cubo sob qualquer ângulo. A cena se adapta automaticamente ao redimensionamento da janela.
 
 ## Como executar
 
